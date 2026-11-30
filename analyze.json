@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 1795480063954,
+  "lastUpdate": 1796067572260,
   "repoUrl": "https://github.com/luau-lang/luau",
   "entries": {
     "luau-analyze": [
@@ -30881,6 +30881,72 @@
           {
             "name": "regex-dcr",
             "value": 1438.72,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-analyze"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "203460304+DavidLoveLuau@users.noreply.github.com",
+            "name": "David",
+            "username": "DavidLoveLuau"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "48dedaff5ade47b47443f17075c4d070077687e4",
+          "message": "Narrow select's first argument to number | \"#\" (#3081)\n\nThe built-in `select` signature currently accepts any `string` as its\nfirst argument. Narrow it to `number | \"#\"` in both variants of the base\nbuilt-in definitions, behind the `LuauNarrowSelectSignature` fast flag,\nwhile preserving the existing return type and magic inference.\n\n**Validation:**\n- Added tests for invalid string arguments and valid `\"#\"`/numeric\narguments.\n- All 125 built-in tests pass with the fast flag enabled and disabled.",
+          "timestamp": "2026-11-30T10:48:01-08:00",
+          "tree_id": "c0a88b9790cca8dced2df641ee2a7247be542f2b",
+          "url": "https://github.com/luau-lang/luau/commit/48dedaff5ade47b47443f17075c4d070077687e4"
+        },
+        "date": 1796067572249,
+        "tool": "benchmarkluau",
+        "benches": [
+          {
+            "name": "map-nonstrict",
+            "value": 4.77837,
+            "unit": "4ms",
+            "range": "±0%",
+            "extra": "luau-analyze"
+          },
+          {
+            "name": "map-strict",
+            "value": 5.88547,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-analyze"
+          },
+          {
+            "name": "map-dcr",
+            "value": 17.0392,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-analyze"
+          },
+          {
+            "name": "regex-nonstrict",
+            "value": 7.94005,
+            "unit": "7ms",
+            "range": "±0%",
+            "extra": "luau-analyze"
+          },
+          {
+            "name": "regex-strict",
+            "value": 10.5114,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-analyze"
+          },
+          {
+            "name": "regex-dcr",
+            "value": 1439.89,
             "unit": "ms",
             "range": "±0%",
             "extra": "luau-analyze"

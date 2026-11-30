@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 1795480064104,
+  "lastUpdate": 1796067572429,
   "repoUrl": "https://github.com/luau-lang/luau",
   "entries": {
     "luau-compile": [
@@ -42084,6 +42084,100 @@
           {
             "name": "map-O0",
             "value": 0.720842,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O1",
+            "value": 0.822612,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2",
+            "value": 1.01198,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-codegen",
+            "value": 5.06654,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-t1-codegen",
+            "value": 5.07531,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O0",
+            "value": 1.72234,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O1",
+            "value": 2.06863,
+            "unit": "2ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2",
+            "value": 3.0414,
+            "unit": "3ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-codegen",
+            "value": 15.5732,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-t1-codegen",
+            "value": 15.0804,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "203460304+DavidLoveLuau@users.noreply.github.com",
+            "name": "David",
+            "username": "DavidLoveLuau"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "48dedaff5ade47b47443f17075c4d070077687e4",
+          "message": "Narrow select's first argument to number | \"#\" (#3081)\n\nThe built-in `select` signature currently accepts any `string` as its\nfirst argument. Narrow it to `number | \"#\"` in both variants of the base\nbuilt-in definitions, behind the `LuauNarrowSelectSignature` fast flag,\nwhile preserving the existing return type and magic inference.\n\n**Validation:**\n- Added tests for invalid string arguments and valid `\"#\"`/numeric\narguments.\n- All 125 built-in tests pass with the fast flag enabled and disabled.",
+          "timestamp": "2026-11-30T10:48:01-08:00",
+          "tree_id": "c0a88b9790cca8dced2df641ee2a7247be542f2b",
+          "url": "https://github.com/luau-lang/luau/commit/48dedaff5ade47b47443f17075c4d070077687e4"
+        },
+        "date": 1796067572415,
+        "tool": "benchmarkluau",
+        "benches": [
+          {
+            "name": "map-O0",
+            "value": 0.720854,
             "unit": "0ms",
             "range": "±0%",
             "extra": "luau-compile"
