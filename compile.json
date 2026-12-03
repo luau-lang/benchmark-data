@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 1796243579526,
+  "lastUpdate": 1796325066410,
   "repoUrl": "https://github.com/luau-lang/luau",
   "entries": {
     "luau-compile": [
@@ -42335,6 +42335,100 @@
           {
             "name": "regex-O2-t1-codegen",
             "value": 15.0805,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "86601049+5-erin@users.noreply.github.com",
+            "name": "erin5",
+            "username": "5-erin"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b12d1dbfb01546ac4fabcd29722a7272fe5496e3",
+          "message": "Improve \"block too big\" errors (#2579)\n\nWill now be \"memory allocation error: [string/buffer/userdata] too big\n(exceeds maximum of X bytes)\" when applicable\n\n---------\n\nCo-authored-by: PhoenixWhitefire <86601049+PhoenixWhitefire@users.noreply.github.com>",
+          "timestamp": "2026-12-03T10:28:28-08:00",
+          "tree_id": "8b3b6f0326d99303e3d7b85263828bdf3b38b77c",
+          "url": "https://github.com/luau-lang/luau/commit/b12d1dbfb01546ac4fabcd29722a7272fe5496e3"
+        },
+        "date": 1796325066396,
+        "tool": "benchmarkluau",
+        "benches": [
+          {
+            "name": "map-O0",
+            "value": 0.72085,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O1",
+            "value": 0.822517,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2",
+            "value": 1.01372,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-codegen",
+            "value": 5.0683,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-t1-codegen",
+            "value": 5.07706,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O0",
+            "value": 1.72244,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O1",
+            "value": 2.06876,
+            "unit": "2ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2",
+            "value": 3.04129,
+            "unit": "3ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-codegen",
+            "value": 15.5731,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-t1-codegen",
+            "value": 15.0803,
             "unit": "ms",
             "range": "±0%",
             "extra": "luau-compile"
