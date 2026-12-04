@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 1796325066410,
+  "lastUpdate": 1796419027278,
   "repoUrl": "https://github.com/luau-lang/luau",
   "entries": {
     "luau-compile": [
@@ -42429,6 +42429,100 @@
           {
             "name": "regex-O2-t1-codegen",
             "value": 15.0803,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "tschollenberger@roblox.com",
+            "name": "Tom Schollenberger",
+            "username": "tommyscholly"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5d0e79e61d11ac01888802afabf2476d4e18a0f4",
+          "message": "Sync to upstream/release/749 (#3181)\n\nWe're back from the holidays with another full Luau release! 🦃 🥧\n\n## Analysis\n- Classes now report `MissingConstructor` if a class has private fields but no constructor.\n- `IllegalPrivateAccess` is now reported with the following subcases:\n    - `UnknownProp`: This is reported if we index an error suppressing type with an unknown private field inside a method.\n    - `NonMethodContext`: An object or class was indexed with a private field outside a method of the relevant class.\n    - `NotAClass`: A value that isn't an object or class was indexed with a private field inside a class method.\n    - `UnknownPropOnClass`, `UnknownPropOnInstance`: An unknown private field was indexed.\n- `AssignIndexConstraint` now handles union types.\n- Generic bounds now capture `any` instead of falling back to `unknown | *error-type*`.\n- Fixed a type error when inferring `setmetatable(Y, Z)` when `Y` has an unowned blocked type.\n- A parenthesized type group inside type arguments (`useState<<(A | B)?>>`) now spans its parentheses in the AST, so tools that reprint Luau source no longer corrupt it.\n- Added autocomplete support for the `types` library.\n- Fixed a stack overflow when iterating over a self-referential metatable type.\n\n## Compiler & Runtime\n\n- Fixed `coroutine.wrap` erroring without clearing finalizers, allowing `coroutine.close` to still run said finalizers.\n- Added NCG fallbacks for class-related bytecodes.\n- Optimized fp64 vector allocation and garbage collection.\n- Fixed table constant not being recorded when replacing a previous constant, plus constant records not being preserved correctly in nested scopes and between loop iterations. (#3132)\n- Constant folding cost model no longer treats Unknown records as constants.\n- Constant folding cost model includes cost of an IIFE body.\n- Fixed a miscompilation in the Inliner with inlined variadic function parameter reads within loops.\n- Introduced a new attribute, `@noinline`, which prevents both compile-time and runtime function inlining.\n\nCo-authored-by: Andy Friesen <afriesen@roblox.com>\nCo-authored-by: Annie Tang <annietang@roblox.com>\nCo-authored-by: Hunter Goldstein <hgoldstein@roblox.com>\nCo-authored-by: Sora Kanosue <skanosue@roblox.com>\nCo-authored-by: Thomas Schollenberger <tschollenberger@roblox.com>\nCo-authored-by: Vyacheslav Egorov <vegorov@roblox.com>",
+          "timestamp": "2026-12-04T12:48:39-08:00",
+          "tree_id": "e4d3c57053cb74e71c7b227505e2cbc5127654ba",
+          "url": "https://github.com/luau-lang/luau/commit/5d0e79e61d11ac01888802afabf2476d4e18a0f4"
+        },
+        "date": 1796419027271,
+        "tool": "benchmarkluau",
+        "benches": [
+          {
+            "name": "map-O0",
+            "value": 0.721306,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O1",
+            "value": 0.824071,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2",
+            "value": 1.0188,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-codegen",
+            "value": 5.07324,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-t1-codegen",
+            "value": 5.08197,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O0",
+            "value": 1.72229,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O1",
+            "value": 2.07285,
+            "unit": "2ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2",
+            "value": 3.07162,
+            "unit": "3ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-codegen",
+            "value": 15.6033,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-t1-codegen",
+            "value": 15.1104,
             "unit": "ms",
             "range": "±0%",
             "extra": "luau-compile"
