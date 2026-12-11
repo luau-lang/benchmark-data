@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 1796419027278,
+  "lastUpdate": 1797028403412,
   "repoUrl": "https://github.com/luau-lang/luau",
   "entries": {
     "luau-compile": [
@@ -42523,6 +42523,100 @@
           {
             "name": "regex-O2-t1-codegen",
             "value": 15.1104,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "skanosue@roblox.com",
+            "name": "Sora Kanosue",
+            "username": "skberkeley"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d87dca357ec377579c12e68651356f7d08fbedfb",
+          "message": "Sync to upstream/release/750 (#3189)\n\nIt breaks my heart to announce that this will be the second to last Luau\nrelease ever (of 2026) 🪦 . Enjoy!\n\n## Analysis\n- Improve correctness of how subtyping collects bounds for generics.\n- Prevent normalization from creating empty or 1-element unions.\n- Saturate type alias arguments to better detect infinite types.\n- Improve type inference of `select` to produce an empty pack in certain\ncases (addresses #3147).\n- Fix a bug where we were infinitely expanding a type alias involving\ntype packs.\n- Introduces an `OrderedDenseHashMap` for use in normalization.\n- Ensure that subtyping is exited more consistently when it hits a\nlimit.\n- Classes: Allow a child class nested in its parent to access private\nfields of the parent.\n\n## Compiler\n- NCG/JIT Inliner: Ensure use of macros for TValue accesses.\n- NCG: Fix alignment of TValue in A64 lowering of\n`GET_TABLE`/`SET_TABLE`.\n- NCG: Add lowerings for embedder-specialized userdata reads.\n- NCG: Use an iterative algorithm to kill blocks after a fallback\ninstead of a recursive one.\n- NCG: Fix a bug involving lazy restore locations.\n\n## Runtime\n- Made coroutine resume more resilient against incorrect Luau C API use\non suspended threads.\n\n## Miscellaneous\n- Move the buffer vector library out from behind a debug flag.\n\nCo-authored-by: Andy Friesen <afriesen@roblox.com>\nCo-authored-by: Hunter Goldstein <hgoldstein@roblox.com>\nCo-authored-by: Ilya Rezvov <irezvov@roblox.com>\nCo-authored-by: Sora Kanosue <skanosue@roblox.com>\nCo-authored-by: Thomas Schollenberger <tschollenberger@roblox.com>\nCo-authored-by: Vighnesh Vijay <vvijay@roblox.com>\nCo-authored-by: Vyacheslav Egorov <vegorov@roblox.com>",
+          "timestamp": "2026-12-11T13:19:25-08:00",
+          "tree_id": "d49ff64b2791aefffe3aefa69a3652dd230661f7",
+          "url": "https://github.com/luau-lang/luau/commit/d87dca357ec377579c12e68651356f7d08fbedfb"
+        },
+        "date": 1797028403399,
+        "tool": "benchmarkluau",
+        "benches": [
+          {
+            "name": "map-O0",
+            "value": 0.721049,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O1",
+            "value": 0.823775,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2",
+            "value": 1.01577,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-codegen",
+            "value": 5.08911,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-t1-codegen",
+            "value": 5.09817,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O0",
+            "value": 1.72212,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O1",
+            "value": 2.07214,
+            "unit": "2ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2",
+            "value": 3.06746,
+            "unit": "3ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-codegen",
+            "value": 15.6605,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-t1-codegen",
+            "value": 15.1704,
             "unit": "ms",
             "range": "±0%",
             "extra": "luau-compile"
