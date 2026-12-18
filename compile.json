@@ -1,5 +1,5 @@
 {
-  "lastUpdate": 1797443548067,
+  "lastUpdate": 1797615374574,
   "repoUrl": "https://github.com/luau-lang/luau",
   "entries": {
     "luau-compile": [
@@ -42711,6 +42711,100 @@
           {
             "name": "regex-O2-t1-codegen",
             "value": 15.1709,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "98965493+annieetang@users.noreply.github.com",
+            "name": "Annie Tang",
+            "username": "annieetang"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "658989e5a686c2983fc47bbf28c20a4733aef232",
+          "message": "Sync to upstream/release/751 (#3207)\n\n❄️ Happy holidays, everyone! ❄️\nThis is our last release of the year, so we're shipping a stocking full\nof updates before we head out for the break. 🎁\n\n### Runtime 🌲\n- Bit shifts in `bit32` that overflowed now give results that match the\nLua spec, and `table.find` no longer wraps around to negative indices\nwith extreme start values.\n- \"Too big\" memory allocation errors now say what was too big and what\nthe limit is, e.g. `memory allocation error: userdata too big (exceeds\nmaximum of N bytes)`.\n- Fixed the debugger resuming incorrectly (and showing wrong error\nvalues) when breaking on an error inside `xpcall`.\n- Fixed several native code generation bugs, including wrong results\nfrom load/storepropagation, register spilling, buffer bounds-check\nmerging, `typeof`, and dead store elimination.\n\n### Analysis ⛄\n- Fixed an internal compiler error when a type function evaluates to\nitself, e.g. `index<typeof(data), K>` passed through a generic function.\n- Faster type checking for code with disjoint unions (like `(false?) &\n~(false?)`): about 9% faster in nonstrict mode.\n- Faster subtyping checks between identical type packs.\n\nAnd that's it for 2026! Thanks everyone for all the contributions, RFCs,\nand feedback this year. Stay tuned for the Luau End of Year Newsletter,\nwhere we'll give a recap of everything that shipped in 2026 and what\nmight be coming next. See you in the new year! 🥂\n\n----------\nCo-authored-by: Andy Friesen <afriesen@roblox.com>\nCo-authored-by: Annie Tang <annietang@roblox.com>\nCo-authored-by: Hunter Goldstein <hgoldstein@roblox.com>\nCo-authored-by: Ilya Rezvov <irezvov@roblox.com>\nCo-authored-by: Sora Kanosue <skanosue@roblox.com>\nCo-authored-by: Thomas Schollenberger <tschollenberger@roblox.com>\nCo-authored-by: Varun Saini <vsaini@roblox.com>\nCo-authored-by: Vyacheslav Egorov <vegorov@roblox.com>\n\n---------\n\nCo-authored-by: Vyacheslav Egorov <vegorov@roblox.com>\nCo-authored-by: Ariel Weiss <arielweiss@roblox.com>\nCo-authored-by: Andy Friesen <afriesen@roblox.com>\nCo-authored-by: Hunter Goldstein <hgoldstein@roblox.com>\nCo-authored-by: Varun Saini <61795485+vrn-sn@users.noreply.github.com>\nCo-authored-by: Sora Kanosue <skanosue@roblox.com>\nCo-authored-by: Ilya Rezvov <irezvov@roblox.com>\nCo-authored-by: Vighnesh Vijay <vvijay@roblox.com>\nCo-authored-by: Andreas Haeberlen <andreas.haeberlen@roblox.com>\nCo-authored-by: Thomas Schollenberger <tschollenberger@roblox.com>",
+          "timestamp": "2026-12-18T08:38:48-08:00",
+          "tree_id": "f21ee7b86770721f5f1cdb9498fcadbfa4503096",
+          "url": "https://github.com/luau-lang/luau/commit/658989e5a686c2983fc47bbf28c20a4733aef232"
+        },
+        "date": 1797615374564,
+        "tool": "benchmarkluau",
+        "benches": [
+          {
+            "name": "map-O0",
+            "value": 0.721181,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O1",
+            "value": 0.823854,
+            "unit": "0ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2",
+            "value": 1.01976,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-codegen",
+            "value": 5.15364,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "map-O2-t1-codegen",
+            "value": 5.16314,
+            "unit": "5ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O0",
+            "value": 1.72231,
+            "unit": "1ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O1",
+            "value": 2.07236,
+            "unit": "2ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2",
+            "value": 3.0688,
+            "unit": "3ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-codegen",
+            "value": 15.8505,
+            "unit": "ms",
+            "range": "±0%",
+            "extra": "luau-compile"
+          },
+          {
+            "name": "regex-O2-t1-codegen",
+            "value": 15.3394,
             "unit": "ms",
             "range": "±0%",
             "extra": "luau-compile"
